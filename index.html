@@ -1,0 +1,2016 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="color-scheme" content="light" />
+    <title>Vista Power Logistics | ارائه دمو</title>
+
+    <link rel="stylesheet" href="vendor/reveal/dist/reset.css" />
+    <link rel="stylesheet" href="vendor/reveal/dist/reveal.css" />
+    <link rel="stylesheet" href="css/vpl-theme.css" />
+  </head>
+
+  <body>
+    <!-- Fixed (not scaled) timeline -->
+    <div class="deck-timeline" id="deckTimeline" aria-label="تایم‌لاین اسلایدها">
+      <div class="deck-timeline__label" id="deckTimelineLabel">…</div>
+      <div class="deck-timeline__track" aria-hidden="true">
+        <div class="deck-timeline__line"></div>
+        <div class="deck-timeline__dots"></div>
+      </div>
+      <div class="deck-timeline__hint">کلیدهای ←/→ یا لمس برای جابه‌جایی</div>
+    </div>
+
+    <!-- Embed modal -->
+    <div class="embed-modal" id="embedModal" role="dialog" aria-modal="true" aria-label="نمایش سایت درون ارائه">
+      <div class="embed-modal__panel">
+        <div class="embed-modal__bar">
+          <div class="embed-modal__title">
+            <span>دمو تحت وب</span>
+            <code id="embedUrlCode">…</code>
+          </div>
+          <div class="embed-modal__actions">
+            <a class="btn btn--primary" id="embedOpenNewTab" href="#" target="_blank" rel="noopener">باز کردن در تب جدید</a>
+            <button class="btn" type="button" id="embedClose">بستن</button>
+          </div>
+        </div>
+        <div class="embed-modal__hint">اگر صفحه داخل ارائه باز نشد (محدودیت امنیتی مرورگر/سایت)، از «تب جدید» استفاده کنید.</div>
+        <iframe id="embedFrame" title="Embedded website" src="about:blank" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="slides">
+        <!-- 01 -->
+        <section class="vpl-slide" data-scheme="core" data-chapter="معرفی" data-timeline="عنوان">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 128 L74 78 L120 104 L172 52" />
+                <path d="M74 78 L74 148" opacity="0.55" />
+                <path d="M120 104 L120 168" opacity="0.55" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="24" cy="128" r="10" />
+                <circle cx="74" cy="78" r="10" />
+                <circle cx="120" cy="104" r="10" />
+                <circle cx="172" cy="52" r="10" />
+                <circle cx="74" cy="148" r="8" opacity="0.75" />
+                <circle cx="120" cy="168" r="8" opacity="0.75" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">Vista Power Logistics | نسخه دمو سازمانی (تحت وب، ریسپانسیو، فارسی)</div>
+                </div>
+              </div>
+
+              <div class="client">
+                <img src="assets/logos/semnan.svg" alt="برق منطقه‌ای استان سمنان" />
+                <div>برق منطقه‌ای استان سمنان</div>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">پلتفرم جامع تدارکات هوشمند</div>
+                <h1>داشبوردهای تصمیم‌یار برای مدیریت تامین، موجودی و تامین‌کنندگان</h1>
+                <p class="subtitle">
+                  ارائه دمو پلتفرم «تدارکات هوشمند» ویژه شرکت برق منطقه‌ای استان سمنان با تمرکز بر کنترل چرخه تامین، هشدار اقلام بحرانی و تحلیل‌های نقش‌محور.
+                </p>
+
+                <ul class="bullets">
+                  <li class="fragment">نقش‌محور: مدیران، کارشناسان تدارکات، تامین‌کنندگان</li>
+                  <li class="fragment">گزارش‌های تصویری + تحلیل‌های AI + کنترل سطح دسترسی</li>
+                  <li class="fragment">طراحی‌شده برای ارائه مدیریتی (تقویم شمسی، مسیرهای ساده، موبایل‌فرندلی)</li>
+                </ul>
+
+                <div class="btnrow">
+                  <a class="btn btn--primary" href="#" data-embed-url="https://logestics.vistapower.ir/">باز کردن دمو داخل ارائه</a>
+                  <a class="btn" href="#" data-embed-url="https://logestics.vistapower.ir/login">ورود به پنل دمو</a>
+                </div>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تصویر مفهومی تدارکات هوشمند">
+                  <defs>
+                    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="var(--accent-2)" />
+                      <stop offset="1" stop-color="var(--accent-3)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="56" y="88" width="448" height="320" rx="28" fill="rgba(255,255,255,0.78)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="80" y="118" width="400" height="44" rx="16" fill="rgba(11,16,32,0.06)" />
+                  <rect x="96" y="132" width="110" height="16" rx="8" fill="url(#g1)" opacity="0.92" />
+                  <rect x="216" y="132" width="86" height="16" rx="8" fill="rgba(11,16,32,0.12)" />
+                  <rect x="308" y="132" width="64" height="16" rx="8" fill="rgba(11,16,32,0.12)" />
+
+                  <g opacity="0.95">
+                    <rect x="88" y="186" width="188" height="96" rx="22" fill="rgba(255,255,255,0.9)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M112 258 C142 220 168 248 196 214 C224 180 248 206 264 190" fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="112" cy="258" r="7" fill="var(--accent)" />
+                    <circle cx="196" cy="214" r="7" fill="var(--accent-2)" />
+                    <circle cx="264" cy="190" r="7" fill="var(--accent-3)" />
+                  </g>
+
+                  <g opacity="0.95">
+                    <rect x="292" y="186" width="188" height="96" rx="22" fill="rgba(255,255,255,0.9)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="316" y="214" width="48" height="44" rx="12" fill="url(#g2)" opacity="0.85" />
+                    <rect x="372" y="204" width="48" height="54" rx="12" fill="rgba(11,16,32,0.10)" />
+                    <rect x="428" y="224" width="28" height="34" rx="10" fill="rgba(11,16,32,0.10)" />
+                  </g>
+
+                  <g transform="translate(94 356)" opacity="0.95">
+                    <path d="M52 122 L80 62 L108 122" fill="none" stroke="rgba(11,16,32,0.22)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M80 62 L80 18" fill="none" stroke="rgba(11,16,32,0.22)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M56 78 L104 78" fill="none" stroke="rgba(11,16,32,0.22)" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="80" cy="18" r="10" fill="url(#g1)" />
+                  </g>
+
+                  <g transform="translate(290 356)" opacity="0.95">
+                    <rect x="10" y="44" width="168" height="96" rx="22" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M36 112 h116" stroke="rgba(11,16,32,0.18)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M36 84 h88" stroke="rgba(11,16,32,0.18)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M36 56 h64" stroke="url(#g2)" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="152" cy="60" r="10" fill="url(#g1)" />
+                  </g>
+
+                  <circle cx="476" cy="88" r="28" fill="url(#g1)" opacity="0.16" />
+                  <circle cx="94" cy="92" r="34" fill="url(#g2)" opacity="0.14" />
+                  <circle cx="488" cy="436" r="38" fill="url(#g2)" opacity="0.12" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>ارائه: مسعود بخشی | مدیرعامل</div>
+              <a href="https://logestics.vistapower.ir/" target="_blank" rel="noopener">logestics.vistapower.ir</a>
+              <div>Vista Power</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            امروز دمو پلتفرم جامع تدارکات هوشمند را ارائه می‌کنیم؛ سامانه‌ای تحت وب که کل چرخه تدارکات را با داشبوردهای نقش‌محور، گزارش‌های تصویری، تحلیل‌های هوش مصنوعی و کنترل سطح دسترسی پوشش می‌دهد.
+            در نسخه دمو تاکید شده همه مسیرها و گزارش‌ها با تقویم شمسی طراحی شده‌اند و برای ارائه مدیریتی آماده است.
+          </aside>
+        </section>
+
+        <!-- 02 -->
+        <section class="vpl-slide" data-scheme="risk" data-chapter="مسئله" data-timeline="مسئله سازمانی">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M100 26 L182 170 H18 Z" />
+                <path d="M100 76 V116" />
+                <path d="M100 144 v0" />
+              </g>
+              <circle cx="100" cy="144" r="8" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">Vista Power Logistics</div>
+                  <div class="brand__meta">چرا تدارکات باید «تصمیم‌یار» شود؟</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">برق منطقه‌ای استان سمنان</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">مسئله سازمانی در تدارکات برق</div>
+                <h2>وقتی دید یکپارچه نباشد، تصمیم‌ها دیر و واکنشی می‌شود</h2>
+                <ul class="bullets">
+                  <li class="fragment">طولانی شدن چرخه تامین و خواب تجهیزات</li>
+                  <li class="fragment">ریسک کمبود اقلام بحرانی و اثر مستقیم بر بهره‌برداری</li>
+                  <li class="fragment">نبود دید واحد از سفارش‌ها، موجودی و عملکرد تامین‌کننده</li>
+                  <li class="fragment">تصمیم‌گیری سخت بین «قیمت / کیفیت / زمان تحویل»</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تصویر مفهومی چالش‌ها">
+                  <defs>
+                    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="280" cy="280" r="210" fill="rgba(255,255,255,0.7)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+
+                  <g transform="translate(108 110)">
+                    <rect x="0" y="0" width="170" height="170" rx="26" fill="rgba(255,255,255,0.88)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <circle cx="85" cy="88" r="48" fill="rgba(11,16,32,0.05)" />
+                    <path d="M85 60 v32 l22 14" stroke="url(#r1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    <circle cx="85" cy="88" r="6" fill="var(--accent)" />
+                    <path d="M40 132 h90" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(292 110)">
+                    <rect x="0" y="0" width="170" height="170" rx="26" fill="rgba(255,255,255,0.88)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M48 128 L85 54 L122 128 Z" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.18)" stroke-width="6" stroke-linejoin="round" />
+                    <path d="M85 78 v24" stroke="url(#r1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="85" cy="118" r="6" fill="var(--accent-2)" />
+                    <path d="M40 132 h90" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+                  </g>
+
+                  <g transform="translate(108 304)">
+                    <rect x="0" y="0" width="354" height="160" rx="26" fill="rgba(255,255,255,0.88)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M42 86 h270" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M42 44 h210" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M42 126 h160" stroke="url(#r1)" stroke-width="8" stroke-linecap="round" />
+                    <g transform="translate(286 52)">
+                      <circle cx="26" cy="26" r="26" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.16)" stroke-width="4" />
+                      <path d="M26 12 v16 l10 8" stroke="url(#r1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>هدف: تبدیل گزارش‌های پراکنده به «تصمیم‌سازی لحظه‌ای»</div>
+              <div class="muted">Vista Power Logistics</div>
+              <div>۲ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            در شرکت‌های بهره‌بردار، تدارکات فقط خرید نیست؛ موضوع، تداوم خدمت است.
+            اگر دید یکپارچه از سفارش‌ها، موجودی و تامین‌کنندگان نباشد، تصمیم‌ها دیر و واکنشی می‌شود.
+            این سامانه آمده تا تصمیم‌سازی را از پراکندگی و گزارش دستی خارج کند و به داشبورد تصمیم‌یار تبدیل کند.
+          </aside>
+        </section>
+
+        <!-- 03 -->
+        <section class="vpl-slide" data-scheme="dash" data-chapter="دمو" data-timeline="شاخص‌های دمو">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M34 142 V62" />
+                <path d="M84 142 V84" />
+                <path d="M134 142 V104" />
+                <path d="M164 142 V46" />
+                <path d="M24 142 H176" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">Vista Power Logistics</div>
+                  <div class="brand__meta">نمایش شاخص‌ها روی داشبورد دمو</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">نمایشی در نسخه دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">دمو چه چیزی را نشان می‌دهد؟</div>
+                <h2>شاخص‌های کلیدی برای ارائه مدیریتی</h2>
+
+                <div class="subgrid">
+                  <div class="card fragment">
+                    <div class="card__label">سفارشات باز</div>
+                    <div class="card__value">۱۲۴</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">تامین به‌موقع</div>
+                    <div class="card__value">۹۶٪</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">اقلام بحرانی</div>
+                    <div class="card__value"><span class="danger">۱۸</span> <small>نیازمند اقدام فوری</small></div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">گزارش بلادرنگ تامین</div>
+                    <div class="card__value">۷۲٪</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">پیشرفت ماهانه</div>
+                    <div class="card__value">دی ۱۴۰۳</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">امتیاز کیفیت تامین‌کنندگان برتر</div>
+                    <div class="card__value">۹.۴ <small>از ۱۰</small></div>
+                  </div>
+                </div>
+
+                <p class="note">
+                  اعداد فوق در دمو «نمونه نمایشی» هستند؛ در نسخه عملیاتی، داشبورد با داده‌های واقعی سازمان تغذیه می‌شود.
+                </p>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تصویر مفهومی داشبورد">
+                  <defs>
+                    <linearGradient id="d1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="70" y="96" width="420" height="344" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="94" y="126" width="372" height="54" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="112" y="145" width="96" height="16" rx="8" fill="url(#d1)" opacity="0.9" />
+                  <rect x="216" y="145" width="76" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+                  <rect x="298" y="145" width="60" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+
+                  <rect x="94" y="196" width="210" height="112" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <path d="M120 278 C150 240 178 262 206 232 C234 202 260 214 280 206" fill="none" stroke="url(#d1)" stroke-width="6" stroke-linecap="round" />
+                  <circle cx="120" cy="278" r="7" fill="var(--accent)" />
+                  <circle cx="206" cy="232" r="7" fill="var(--accent-2)" />
+                  <circle cx="280" cy="206" r="7" fill="var(--accent-3)" />
+
+                  <rect x="324" y="196" width="142" height="112" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <rect x="346" y="222" width="24" height="62" rx="10" fill="url(#d1)" opacity="0.85" />
+                  <rect x="378" y="242" width="24" height="42" rx="10" fill="rgba(11,16,32,0.12)" />
+                  <rect x="410" y="232" width="24" height="52" rx="10" fill="rgba(11,16,32,0.12)" />
+
+                  <rect x="94" y="324" width="372" height="96" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <path d="M122 368 h248" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M122 346 h196" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M122 390 h162" stroke="url(#d1)" stroke-width="8" stroke-linecap="round" />
+                  <circle cx="406" cy="372" r="14" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                  <path d="M406 364 v12" stroke="url(#d1)" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>خروجی‌های تصویری برای تصمیم‌گیری سریع</div>
+              <div class="muted">KPI Dashboard</div>
+              <div>۳ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            این اعداد روی صفحه دمو نمایش داده شده و برای ارائه مدیریتی عالی است: تعداد سفارشات باز، درصد تامین به‌موقع، اقلام بحرانی، پیشرفت ماهانه تامین و امتیاز تامین‌کنندگان.
+            در اجرای واقعی همین داشبورد با داده‌های عملیاتی سازمان شما تغذیه می‌شود و عددها واقعی می‌شوند.
+          </aside>
+        </section>
+
+        <!-- 04 -->
+        <section class="vpl-slide" data-scheme="roles" data-chapter="دمو" data-timeline="خروجی‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M32 54 H168 V146 H32 Z" />
+                <path d="M32 90 H168" />
+                <path d="M72 90 V146" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">Vista Power Logistics</div>
+                  <div class="brand__meta">خروجی‌های نقش‌محور</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">خروجی‌های اصلی سامانه</div>
+                <h2>هر نقش، همان چیزی را می‌بیند که باید ببیند</h2>
+                <div class="callouts">
+                  <div class="callout fragment">
+                    <h3>داشبورد مدیریتی</h3>
+                    <p>نمای کلی زنجیره تامین، ریسک‌ها و تصمیم‌های فوری.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>داشبورد کارشناسان تدارکات</h3>
+                    <p>ثبت/تایید درخواست، پیگیری تامین و هشدار کسری موجودی.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>داشبورد تامین‌کنندگان</h3>
+                    <p>SLA، تحویل‌ها، تاخیرها، شفافیت مالی و مستندسازی تعاملات.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>تحلیل‌های AI + گزارش‌های تصویری</h3>
+                    <p>پیش‌بینی، تشخیص ریسک و پیشنهاد اقدام برای تصمیم‌گیری.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نقش‌ها و داشبوردها">
+                  <defs>
+                    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="92" y="124" width="376" height="312" rx="28" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="118" y="154" width="324" height="56" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="140" y="176" width="92" height="16" rx="8" fill="url(#p1)" opacity="0.9" />
+
+                  <g transform="translate(126 232)">
+                    <rect x="0" y="0" width="148" height="88" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="44" cy="44" r="20" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M36 50 l8 6 l14 -18" fill="none" stroke="url(#p1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M78 36 h48" stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M78 56 h36" stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(286 232)">
+                    <rect x="0" y="0" width="148" height="88" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="44" cy="44" r="20" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M34 46 q10 -18 20 0 q-10 18 -20 0" fill="none" stroke="url(#p1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M78 36 h48" stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M78 56 h36" stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(126 334)">
+                    <rect x="0" y="0" width="308" height="78" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M30 44 h248" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M30 26 h186" stroke="url(#p1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="266" cy="26" r="10" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>طراحی نقش‌محور + کنترل دسترسی</div>
+              <div class="muted">Role-Based Dashboards</div>
+              <div>۴ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            خود سایت دمو خروجی‌ها را دقیقاً نقش‌محور تعریف کرده: یک داشبورد برای مدیران، یکی برای تامین‌کنندگان و یکی برای کارشناسان.
+            تفاوت اصلی این است که هر نقش، همان چیزی را می‌بیند که باید ببیند، با سطح دسترسی مشخص.
+          </aside>
+        </section>
+
+        <!-- 05 -->
+        <section class="vpl-slide" data-scheme="map" data-chapter="راهکار" data-timeline="ماژول‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M44 48 H92 V96 H44 Z" />
+                <path d="M108 48 H156 V96 H108 Z" />
+                <path d="M44 112 H92 V160 H44 Z" />
+                <path d="M108 112 H156 V160 H108 Z" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">Vista Power Logistics</div>
+                  <div class="brand__meta">نقشه ماژول‌ها (نسخه عملیاتی پیشنهادی)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">قابل انطباق با نیاز سازمان</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">نقشه ماژول‌های پیشنهادی پنل</div>
+                <h2>از درخواست تامین تا ارزیابی تامین‌کننده</h2>
+
+                <div class="chips">
+                  <span class="chip chip--accent">داشبوردها (مدیریتی/کارشناسی/تامین‌کننده)</span>
+                  <span class="chip">مدیریت درخواست تامین (PR) و تاییدات</span>
+                  <span class="chip">RFQ/استعلام و مقایسه پیشنهادها</span>
+                  <span class="chip">سفارش خرید (PO)، تحویل، رسید انبار (GRN)</span>
+                  <span class="chip">مدیریت قراردادها و سقف خرید</span>
+                  <span class="chip">مدیریت موجودی و اقلام بحرانی</span>
+                  <span class="chip">ارزیابی تامین‌کنندگان و SLA</span>
+                  <span class="chip">گزارش‌ها و تحلیل‌های تصمیم‌یار</span>
+                  <span class="chip">تنظیمات، نقش‌ها و دسترسی‌ها</span>
+                </div>
+
+                <p class="note">
+                  این ساختار برای نسخه تولیدی پیشنهاد می‌شود و می‌تواند با منوهای نهایی سازمان/دمو هم‌راستا و هم‌نام‌سازی شود.
+                </p>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نقشه ماژول‌ها">
+                  <defs>
+                    <linearGradient id="m1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                    <linearGradient id="m2" x1="1" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="var(--accent-2)" />
+                      <stop offset="1" stop-color="var(--accent-3)" />
+                    </linearGradient>
+                  </defs>
+
+                  <g transform="translate(86 116)">
+                    <rect x="0" y="0" width="388" height="328" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <g transform="translate(30 28)">
+                      <rect x="0" y="0" width="150" height="92" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                      <path d="M24 54 h102" stroke="url(#m1)" stroke-width="8" stroke-linecap="round" />
+                      <path d="M24 30 h74" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    </g>
+                    <g transform="translate(208 28)">
+                      <rect x="0" y="0" width="150" height="92" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                      <circle cx="44" cy="48" r="18" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                      <path d="M44 40 v16 l10 8" stroke="url(#m2)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                      <path d="M78 34 h56" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                      <path d="M78 56 h42" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    </g>
+
+                    <g transform="translate(30 138)">
+                      <rect x="0" y="0" width="150" height="92" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                      <path d="M26 34 h92" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                      <path d="M26 56 h74" stroke="url(#m1)" stroke-width="8" stroke-linecap="round" />
+                      <path d="M26 78 h52" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    </g>
+                    <g transform="translate(208 138)">
+                      <rect x="0" y="0" width="150" height="92" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                      <rect x="26" y="26" width="34" height="50" rx="12" fill="url(#m2)" opacity="0.85" />
+                      <rect x="70" y="34" width="54" height="14" rx="7" fill="rgba(11,16,32,0.14)" />
+                      <rect x="70" y="56" width="44" height="14" rx="7" fill="rgba(11,16,32,0.14)" />
+                    </g>
+
+                    <g transform="translate(30 248)">
+                      <rect x="0" y="0" width="328" height="60" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                      <path d="M26 34 h236" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                      <circle cx="286" cy="30" r="12" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                      <path d="M286 24 v12" stroke="url(#m1)" stroke-width="5" stroke-linecap="round" />
+                    </g>
+
+                    <path d="M105 132 H283" stroke="rgba(11,16,32,0.12)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M194 132 V248" stroke="rgba(11,16,32,0.12)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>نسخه عملیاتی: ماژولار، قابل توسعه، قابل یکپارچه‌سازی</div>
+              <div class="muted">Modular Map</div>
+              <div>۵ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            ساختار ماژول‌ها مطابق استاندارد سیستم‌های تدارکات و هم‌راستا با محورهای دمو چیده شده: تامین، موجودی، تامین‌کننده، SLA و گزارش‌های تصمیم‌یار.
+            در مرحله استقرار نهایی، عناوین و ترتیب ماژول‌ها دقیقاً با ساختار سازمان و منوهای نهایی هم‌نام‌سازی می‌شود.
+          </aside>
+        </section>
+
+        <!-- 06 -->
+        <section class="vpl-slide" data-scheme="mgmt" data-chapter="راهکار" data-timeline="داشبورد مدیریتی">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M38 156 V82" />
+                <path d="M78 156 V62" />
+                <path d="M118 156 V104" />
+                <path d="M158 156 V46" />
+                <path d="M30 156 H170" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">داشبورد مدیریتی</div>
+                  <div class="brand__meta">نمای کلی زنجیره تامین</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">داشبورد مدیریتی</div>
+                <h2>در چند ثانیه: چه چیزی عقب است؟ چه چیزی بحرانی است؟</h2>
+                <ul class="bullets">
+                  <li class="fragment">نمای کلی زنجیره تامین</li>
+                  <li class="fragment">زمان‌بندی سفارشات و وضعیت تحویل</li>
+                  <li class="fragment">سلامت موجودی‌ها و اقلام بحرانی</li>
+                  <li class="fragment">گزارش ارزیابی تامین‌کنندگان</li>
+                  <li class="fragment">مدیریت قراردادها و سقف خرید</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمای کلی مدیریتی">
+                  <defs>
+                    <linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="78" y="108" width="404" height="340" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="102" y="138" width="356" height="56" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="122" y="160" width="126" height="16" rx="8" fill="url(#gmg)" opacity="0.9" />
+
+                  <g transform="translate(104 214)">
+                    <rect x="0" y="0" width="210" height="120" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M26 78 h158" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M26 52 h120" stroke="url(#gmg)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M26 102 h94" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(332 214)">
+                    <rect x="0" y="0" width="126" height="120" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="62" cy="62" r="40" fill="rgba(11,16,32,0.06)" />
+                    <path d="M62 34 v30 l18 10" fill="none" stroke="url(#gmg)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="62" cy="62" r="6" fill="var(--accent)" />
+                  </g>
+
+                  <g transform="translate(104 352)">
+                    <rect x="0" y="0" width="354" height="76" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M28 40 h262" stroke="rgba(11,16,32,0.18)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M28 24 h186" stroke="url(#gmg)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="316" cy="28" r="12" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تمرکز: تصمیم سریع، اقدام دقیق</div>
+              <div class="muted">Executive View</div>
+              <div>۶ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            طبق متن دمو، داشبورد مدیریتی باید نمای کلی زنجیره تامین، زمان‌بندی سفارشات، سلامت موجودی، ارزیابی تامین‌کنندگان و مدیریت قراردادها و سقف خرید را یکجا بدهد.
+            هدف این است که مدیر در چند ثانیه بفهمد: چه چیزی عقب است، چه چیزی بحرانی است و کجا باید تصمیم بگیرد.
+          </aside>
+        </section>
+
+        <!-- 07 -->
+        <section class="vpl-slide" data-scheme="vendor" data-chapter="راهکار" data-timeline="داشبورد تامین‌کننده">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M56 118 C44 90 68 66 98 72 C112 46 148 54 150 84 C178 92 176 132 146 140 C134 162 96 166 84 144 C64 148 50 136 56 118 Z" />
+                <path d="M80 116 h40" />
+                <path d="M92 102 v28" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">داشبورد تامین‌کنندگان</div>
+                  <div class="brand__meta">SLA، تحویل‌ها، شفافیت مالی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">داشبورد تامین‌کنندگان</div>
+                <h2>پاسخ‌گویی بیشتر، اختلاف کمتر، اجرای دقیق‌تر</h2>
+                <ul class="bullets">
+                  <li class="fragment">پیگیری تحویل‌ها و <span dir="ltr">SLA</span></li>
+                  <li class="fragment">جزئیات فاکتور و پرداخت</li>
+                  <li class="fragment">گزارش تاخیرها و مشکلات</li>
+                  <li class="fragment">وضعیت سفارش‌ها به تفکیک قرارداد/کالا</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شفافیت تامین‌کننده">
+                  <defs>
+                    <linearGradient id="v1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="86" y="140" width="388" height="280" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <g transform="translate(124 186)">
+                    <rect x="0" y="0" width="312" height="92" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="56" cy="46" r="22" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M44 46 h24" stroke="url(#v1)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M56 34 v24" stroke="url(#v1)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M96 34 h170" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M96 56 h124" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(124 294)">
+                    <rect x="0" y="0" width="312" height="92" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M44 54 h224" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M44 34 h164" stroke="url(#v1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="280" cy="44" r="18" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M280 34 v20" stroke="url(#v1)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(170 82)">
+                    <circle cx="110" cy="60" r="54" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M110 60 L150 44" stroke="url(#v1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="110" cy="60" r="8" fill="var(--accent)" />
+                    <path d="M72 60 h76" stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تمرکز: SLA، تاخیرها، و شفافیت مالی</div>
+              <div class="muted">Supplier Portal</div>
+              <div>۷ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            در دمو گفته شده داشبورد تامین‌کنندگان روی اجرای سفارش‌ها، تاریخ‌های تحویل، کیفیت اقلام و شفافیت مالی تمرکز دارد.
+            این یعنی تامین‌کننده هم پاسخ‌گوتر می‌شود، هم اختلاف‌ها مستند می‌شود، هم پیگیری SLA واقعی می‌شود.
+          </aside>
+        </section>
+
+        <!-- 08 -->
+        <section class="vpl-slide" data-scheme="ops" data-chapter="راهکار" data-timeline="داشبورد کارشناسان">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M52 46 H148 V162 H52 Z" />
+                <path d="M74 86 h52" />
+                <path d="M74 116 h52" />
+                <path d="M74 146 h52" />
+                <path d="M134 84 l10 10 l18 -22" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">داشبورد کارشناسان تدارکات</div>
+                  <div class="brand__meta">نقطه عملیات روزانه</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">داشبورد کارشناسان</div>
+                <h2>سیستم فقط گزارش نمی‌دهد؛ جریان کار را ساده می‌کند</h2>
+                <ul class="bullets">
+                  <li class="fragment">ثبت و تایید درخواست تامین</li>
+                  <li class="fragment">پایش موجودی‌ها و هشدار کسری</li>
+                  <li class="fragment">پیش‌بینی نیاز و مصرف</li>
+                  <li class="fragment">پیگیری وضعیت تامین بین انبار و تامین‌کننده</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="جریان کار کارشناسان">
+                  <defs>
+                    <linearGradient id="o1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="110" y="104" width="340" height="380" rx="34" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="150" y="142" width="260" height="54" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="170" y="164" width="120" height="16" rx="8" fill="url(#o1)" opacity="0.9" />
+
+                  <g transform="translate(150 224)">
+                    <rect x="0" y="0" width="260" height="74" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="44" cy="37" r="18" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M36 40 l8 6 l14 -18" fill="none" stroke="url(#o1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M78 30 h150" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M78 50 h110" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(150 312)">
+                    <rect x="0" y="0" width="260" height="74" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="44" cy="37" r="18" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M44 26 v22 l12 10" fill="none" stroke="url(#o1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M78 30 h150" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M78 50 h110" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(150 400)">
+                    <rect x="0" y="0" width="260" height="74" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="44" cy="37" r="18" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                    <path d="M34 42 q10 -18 20 0 q-10 18 -20 0" fill="none" stroke="url(#o1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M78 30 h150" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M78 50 h110" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تمرکز: عملیات روزانه + هشدارها + پیگیری تامین</div>
+              <div class="muted">Procurement Ops</div>
+              <div>۸ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            طبق دمو، داشبورد کارشناسان نقطه عملیات روزانه است: درخواست‌ها، تاییدات، موجودی، پیش‌بینی مصرف و پیگیری تامین.
+            یعنی سیستم فقط گزارش نمی‌دهد؛ جریان کار را هم ساده می‌کند.
+          </aside>
+        </section>
+
+        <!-- 09 -->
+        <section class="vpl-slide" data-scheme="flow" data-chapter="فرآیند" data-timeline="فرآیند استاندارد">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M44 62 H108 V94 H44 Z" />
+                <path d="M118 62 H156 V94 H118 Z" />
+                <path d="M56 112 H144 V146 H56 Z" />
+                <path d="M108 78 h10" />
+                <path d="M100 94 v18" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">فرآیند تدارکات</div>
+                  <div class="brand__meta">قابل کنترل، قابل ردیابی، قابل ممیزی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">End-to-End</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">فرآیند استاندارد تدارکات</div>
+                <h2>چرخه‌ای که سامانه پوشش می‌دهد</h2>
+
+                <div class="steps">
+                  <div class="step fragment"><span class="step__num">۱</span><span class="step__text">ثبت درخواست تامین (<span dir="ltr">PR</span>)</span></div>
+                  <div class="step fragment"><span class="step__num">۲</span><span class="step__text">تاییدات + بودجه/سقف خرید</span></div>
+                  <div class="step fragment"><span class="step__num">۳</span><span class="step__text">استعلام (<span dir="ltr">RFQ</span>) و دریافت پیشنهادها</span></div>
+                  <div class="step fragment"><span class="step__num">۴</span><span class="step__text">مقایسه فنی-مالی و انتخاب تامین‌کننده</span></div>
+                  <div class="step fragment"><span class="step__num">۵</span><span class="step__text">صدور <span dir="ltr">PO</span> و برنامه تحویل</span></div>
+                  <div class="step fragment"><span class="step__num">۶</span><span class="step__text">دریافت کالا/کنترل کیفیت/رسید انبار (<span dir="ltr">GRN</span>)</span></div>
+                  <div class="step fragment"><span class="step__num">۷</span><span class="step__text">فاکتور، تطبیق و پرداخت</span></div>
+                  <div class="step fragment"><span class="step__num">۸</span><span class="step__text">ارزیابی عملکرد تامین‌کننده (<span dir="ltr">SLA</span>)</span></div>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="چرخه فرایند">
+                  <defs>
+                    <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="280" cy="280" r="196" fill="rgba(255,255,255,0.70)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <path d="M280 110 A170 170 0 0 1 432 210" fill="none" stroke="url(#f1)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M438 216 l-8 -24 l-22 12" fill="none" stroke="url(#f1)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <g fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3">
+                    <circle cx="280" cy="110" r="26" />
+                    <circle cx="410" cy="196" r="26" />
+                    <circle cx="420" cy="352" r="26" />
+                    <circle cx="280" cy="450" r="26" />
+                    <circle cx="140" cy="352" r="26" />
+                    <circle cx="150" cy="196" r="26" />
+                  </g>
+                  <g fill="url(#f1)" opacity="0.95">
+                    <circle cx="280" cy="110" r="10" />
+                    <circle cx="410" cy="196" r="10" />
+                    <circle cx="420" cy="352" r="10" />
+                    <circle cx="280" cy="450" r="10" />
+                    <circle cx="140" cy="352" r="10" />
+                    <circle cx="150" cy="196" r="10" />
+                  </g>
+                  <path d="M170 196 L248 140" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M308 140 L392 196" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M418 226 L420 322" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M392 352 L308 420" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M248 420 L170 352" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  <path d="M140 322 L150 226" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>هر مرحله: قابل ردیابی، قابل گزارش، قابل ممیزی</div>
+              <div class="muted">Process Traceability</div>
+              <div>۹ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            این چرخه همان چیزی است که باعث می‌شود تدارکات قابل کنترل و قابل ممیزی شود.
+            مزیت سامانه این است که هر مرحله قابل ردیابی است و در نهایت می‌توان عملکرد تامین‌کننده و سلامت موجودی را به تصمیمات خرید وصل کرد.
+          </aside>
+        </section>
+
+        <!-- 10 -->
+        <section class="vpl-slide" data-scheme="inv" data-chapter="موجودی" data-timeline="اقلام بحرانی">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M44 78 L100 44 L156 78 V156 H44 Z" />
+                <path d="M76 156 V108 H124 V156" />
+                <path d="M44 78 H156" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">مدیریت موجودی</div>
+                  <div class="brand__meta">تمرکز روی اقلام بحرانی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Critical Spares</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">موجودی و اقلام بحرانی</div>
+                <h2>کمبود نباید به بحران تبدیل شود</h2>
+                <ul class="bullets">
+                  <li class="fragment">تعریف اقلام بحرانی (<span dir="ltr">Critical Spares</span>)</li>
+                  <li class="fragment">هشدار موجودی رو به اتمام و نقطه سفارش</li>
+                  <li class="fragment">کنترل رسوب کالا و موجودی راکد</li>
+                  <li class="fragment">انبارگردانی و مغایرت‌ها</li>
+                  <li class="fragment">سطح سرویس (<span dir="ltr">Service Level</span>) برای اقلام کلیدی</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="انبار و هشدار موجودی">
+                  <defs>
+                    <linearGradient id="i1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="96" y="152" width="368" height="276" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <path d="M96 220 H464" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+                  <path d="M96 292 H464" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+                  <path d="M96 364 H464" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+                  <path d="M188 152 V428" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+                  <path d="M280 152 V428" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+                  <path d="M372 152 V428" stroke="rgba(11,16,32,0.12)" stroke-width="6" />
+
+                  <g transform="translate(132 184)">
+                    <rect x="0" y="0" width="72" height="52" rx="16" fill="rgba(11,16,32,0.06)" />
+                    <rect x="8" y="10" width="56" height="12" rx="6" fill="url(#i1)" opacity="0.9" />
+                    <rect x="8" y="28" width="40" height="12" rx="6" fill="rgba(11,16,32,0.14)" />
+                  </g>
+
+                  <g transform="translate(318 308)">
+                    <rect x="0" y="0" width="104" height="90" rx="22" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M52 18 L90 80 H14 Z" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.18)" stroke-width="6" stroke-linejoin="round" />
+                    <path d="M52 42 v20" stroke="url(#i1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="52" cy="70" r="6" fill="var(--accent-2)" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>هشدار اقلام بحرانی = اقدام پیش‌دستانه</div>
+              <div class="muted">Inventory Health</div>
+              <div>۱۰ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            دمو مشخصاً روی «هشدار موجودی بحرانی» تاکید دارد.
+            در اجرا، اقلام بحرانی شبکه تعریف می‌شود، نقطه سفارش و حداقل موجودی تعیین می‌شود، رسوب کالا کنترل می‌شود و سطح سرویس عددی می‌شود تا کمبود به بحران تبدیل نشود.
+          </aside>
+        </section>
+
+        <!-- 11 -->
+        <section class="vpl-slide" data-scheme="analytics" data-chapter="تحلیل" data-timeline="تحلیل تصمیم‌یار">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M48 154 V62" />
+                <path d="M48 154 H164" />
+                <path d="M58 134 L90 108 L118 120 L154 78" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="58" cy="134" r="8" />
+                <circle cx="90" cy="108" r="8" />
+                <circle cx="118" cy="120" r="8" />
+                <circle cx="154" cy="78" r="8" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">تحلیل‌های تصمیم‌یار</div>
+                  <div class="brand__meta">برای مدیر قابل استفاده و قابل اقدام</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Decision Intelligence</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">تحلیل‌هایی که مدیر واقعاً استفاده می‌کند</div>
+                <h2>از KPI تا پیشنهاد اقدام</h2>
+                <ul class="bullets two-col">
+                  <li class="fragment"><span dir="ltr">OTIF</span>: تحویل به‌موقع و کامل تامین‌کننده</li>
+                  <li class="fragment">توزیع <span dir="ltr">Lead Time</span> و روند تاخیرها</li>
+                  <li class="fragment">نرخ کمبود (<span dir="ltr">Stock-out</span>) و ریسک اقلام بحرانی</li>
+                  <li class="fragment">گردش موجودی و <span dir="ltr">Aging</span> (رسوب)</li>
+                  <li class="fragment"><span dir="ltr">Spend Analysis</span>: هزینه به تفکیک کالا/پیمانکار/قرارداد</li>
+                  <li class="fragment"><span dir="ltr">Price Variance</span>: تغییرات قیمت و انحراف از قرارداد</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودارهای تصمیم‌یار">
+                  <defs>
+                    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="88" y="132" width="384" height="300" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+
+                  <g transform="translate(118 172)">
+                    <rect x="0" y="0" width="196" height="120" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M24 92 C56 62 78 86 102 58 C126 30 156 46 172 34" fill="none" stroke="url(#a1)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M24 34 h94" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(328 172)">
+                    <rect x="0" y="0" width="114" height="120" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="57" cy="62" r="38" fill="rgba(11,16,32,0.06)" />
+                    <path d="M57 62 L86 46" stroke="url(#a1)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="57" cy="62" r="7" fill="var(--accent)" />
+                  </g>
+
+                  <g transform="translate(118 308)">
+                    <rect x="0" y="0" width="324" height="98" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <path d="M28 50 h238" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M28 32 h190" stroke="url(#a1)" stroke-width="8" stroke-linecap="round" />
+                    <rect x="286" y="26" width="18" height="46" rx="9" fill="rgba(11,16,32,0.12)" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تحلیل = تصمیم + اقدام</div>
+              <div class="muted">Analytics</div>
+              <div>۱۱ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            این‌ها تحلیل‌هایی هستند که اگر درست نمایش داده شوند، تصمیم خرید را متحول می‌کنند:
+            کدام تامین‌کننده واقعاً به‌موقع تحویل می‌دهد، کجا Lead Time در حال بدتر شدن است،
+            کدام اقلام در آستانه کسری‌اند، و هزینه‌ها کجا نشت می‌کند.
+          </aside>
+        </section>
+
+        <!-- 12 -->
+        <section class="vpl-slide" data-scheme="ai" data-chapter="هوش مصنوعی" data-timeline="AI">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M72 46 C54 46 44 60 44 76 v48 c0 16 10 30 28 30" />
+                <path d="M128 46 c18 0 28 14 28 30 v48 c0 16-10 30-28 30" />
+                <path d="M76 64 h48" />
+                <path d="M76 92 h48" />
+                <path d="M76 120 h48" />
+                <path d="M76 148 h48" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">هوش مصنوعی</div>
+                  <div class="brand__meta">پیشنهاد اقدام بر اساس داده</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">قابلیت‌های AI (طبق دمو)</div>
+                <h2>از پیش‌بینی تا تشخیص ریسک تامین</h2>
+                <ul class="bullets">
+                  <li class="fragment">پیش‌بینی نیازهای مصرفی تجهیزات شبکه برق</li>
+                  <li class="fragment">تشخیص ریسک تامین با توجه به داده‌های گذشته</li>
+                  <li class="fragment">پیشنهاد زمان‌بندی سفارشات بر اساس ظرفیت تامین‌کننده</li>
+                  <li class="fragment">تحلیل هزینه-کیفیت برای انتخاب تامین‌کنندگان برتر</li>
+                  <li class="fragment">تحلیل بر اساس <span dir="ltr">SLA</span> و کیفیت تحویل</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شبکه عصبی مفهومی">
+                  <defs>
+                    <linearGradient id="ai1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="92" y="128" width="376" height="304" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+
+                  <g transform="translate(132 168)" stroke="rgba(11,16,32,0.18)" stroke-width="6" stroke-linecap="round">
+                    <path d="M40 40 L188 30" />
+                    <path d="M40 40 L188 92" />
+                    <path d="M40 120 L188 30" />
+                    <path d="M40 120 L188 92" />
+                    <path d="M40 200 L188 92" />
+                    <path d="M40 200 L188 154" />
+                    <path d="M188 30 L316 70" />
+                    <path d="M188 92 L316 70" />
+                    <path d="M188 154 L316 70" />
+                    <path d="M188 30 L316 160" />
+                    <path d="M188 92 L316 160" />
+                    <path d="M188 154 L316 160" />
+                  </g>
+
+                  <g fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.14)" stroke-width="4">
+                    <circle cx="172" cy="208" r="18" />
+                    <circle cx="172" cy="288" r="18" />
+                    <circle cx="172" cy="368" r="18" />
+
+                    <circle cx="320" cy="198" r="18" />
+                    <circle cx="320" cy="260" r="18" />
+                    <circle cx="320" cy="322" r="18" />
+
+                    <circle cx="448" cy="238" r="18" />
+                    <circle cx="448" cy="328" r="18" />
+                  </g>
+
+                  <g fill="url(#ai1)" opacity="0.95">
+                    <circle cx="172" cy="208" r="7" />
+                    <circle cx="172" cy="288" r="7" />
+                    <circle cx="172" cy="368" r="7" />
+                    <circle cx="320" cy="198" r="7" />
+                    <circle cx="320" cy="260" r="7" />
+                    <circle cx="320" cy="322" r="7" />
+                    <circle cx="448" cy="238" r="7" />
+                    <circle cx="448" cy="328" r="7" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>AI = پیش‌بینی + تشخیص ریسک + پیشنهاد اقدام</div>
+              <div class="muted">ML/AI</div>
+              <div>۱۲ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            این بخش دقیقاً همان چیزی است که دمو می‌گوید: پیش‌بینی مصرف، تشخیص ریسک تامین، پیشنهاد زمان‌بندی سفارش با توجه به ظرفیت تامین‌کننده، و تحلیل هزینه-کیفیت.
+            یعنی سامانه فقط گزارش نمی‌دهد، پیشنهاد قابل اقدام می‌دهد.
+          </aside>
+        </section>
+
+        <!-- 13 -->
+        <section class="vpl-slide" data-scheme="kpi" data-chapter="اندازه‌گیری" data-timeline="KPI موفقیت">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M100 52 a48 48 0 1 0 48 48" />
+                <path d="M100 100 L136 64" />
+                <circle cx="100" cy="100" r="8" fill="currentColor" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">معیارهای ارزیابی موفقیت</div>
+                  <div class="brand__meta">KPI از روز اول</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">طبق دمو</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">معیارهای ارزیابی موفقیت</div>
+                <h2>چه چیزی نشان می‌دهد سامانه اثر گذاشته؟</h2>
+
+                <div class="callouts">
+                  <div class="callout fragment">
+                    <h3>کارایی تامین</h3>
+                    <p>زمان تامین، درصد تحویل به‌موقع، دقت تطبیق سفارش.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>مدیریت موجودی</h3>
+                    <p>هشدار اتمام، کاهش رسوب کالا، موجودی بهینه.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>ارزیابی تامین‌کنندگان</h3>
+                    <p>کیفیت، قیمت، پایبندی به زمان تحویل، <span dir="ltr">SLA</span>.</p>
+                  </div>
+                  <div class="callout fragment">
+                    <h3>تجربه کاربری</h3>
+                    <p>مسیر ساده، گزارش قابل فهم، موبایل‌فرندلی.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="هدف‌گذاری و KPI">
+                  <defs>
+                    <linearGradient id="k1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="280" cy="280" r="190" fill="rgba(255,255,255,0.70)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <circle cx="280" cy="280" r="130" fill="rgba(255,255,255,0.62)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <circle cx="280" cy="280" r="72" fill="rgba(255,255,255,0.62)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <circle cx="280" cy="280" r="18" fill="url(#k1)" opacity="0.95" />
+                  <path d="M280 96 v52" stroke="url(#k1)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M464 280 h-52" stroke="rgba(11,16,32,0.18)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M280 464 v-52" stroke="rgba(11,16,32,0.18)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M96 280 h52" stroke="rgba(11,16,32,0.18)" stroke-width="10" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>KPI = سنجش اثر واقعی سامانه</div>
+              <div class="muted">Success Metrics</div>
+              <div>۱۳ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            خود سایت دمو معیارهای موفقیت را چهار دسته کرده: کارایی تامین، مدیریت موجودی، ارزیابی تامین‌کنندگان و تجربه کاربری.
+            این مهم است چون از روز اول KPI می‌گذاریم و بعداً می‌توانیم نشان دهیم سامانه واقعاً چه اثری گذاشته است.
+          </aside>
+        </section>
+
+        <!-- 14 -->
+        <section class="vpl-slide" data-scheme="data" data-chapter="داده" data-timeline="داده‌های لازم">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="100" cy="52" rx="58" ry="22" />
+                <path d="M42 52 v46 c0 12 26 22 58 22 s58-10 58-22 V52" />
+                <path d="M42 98 v46 c0 12 26 22 58 22 s58-10 58-22 V98" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">داده‌های لازم</div>
+                  <div class="brand__meta">خوراک داشبورد و AI</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Data Readiness</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">داده‌های لازم برای اجرای واقعی</div>
+                <h2>پایه داده، شرط دقت داشبورد و AI</h2>
+                <ul class="bullets two-col">
+                  <li class="fragment">داده اقلام (<span dir="ltr">Item Master</span>): کد، مشخصات، واحد، گروه، جایگزین‌ها</li>
+                  <li class="fragment">داده موجودی: سطح موجودی، گردش، انبارها، سریال/Batch (در صورت وجود)</li>
+                  <li class="fragment">تاریخچه خرید: <span dir="ltr">PR/RFQ/PO</span>، قیمت‌ها، تحویل‌ها، برگشت‌ها</li>
+                  <li class="fragment">تامین‌کنندگان: <span dir="ltr">Vendor Master</span>، ظرفیت، <span dir="ltr">SLA</span>، سوابق کیفیت/تاخیر</li>
+                  <li class="fragment">قراردادها: سقف خرید، شرایط، نرخ‌ها، جریمه‌ها</li>
+                  <li class="fragment">مصرف و نیاز: مصرف دوره‌ای، برنامه تعمیرات، برنامه توسعه شبکه (در صورت دسترسی)</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="داده و مدل">
+                  <defs>
+                    <linearGradient id="dt1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(128 120)">
+                    <rect x="0" y="0" width="304" height="320" rx="32" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <ellipse cx="152" cy="60" rx="92" ry="32" fill="rgba(11,16,32,0.06)" />
+                    <path d="M60 60 v60 c0 18 42 32 92 32 s92-14 92-32 V60" fill="none" stroke="rgba(11,16,32,0.18)" stroke-width="6" />
+                    <path d="M60 120 v60 c0 18 42 32 92 32 s92-14 92-32 v-60" fill="none" stroke="rgba(11,16,32,0.14)" stroke-width="6" opacity="0.9" />
+                    <path d="M60 180 v60 c0 18 42 32 92 32 s92-14 92-32 v-60" fill="none" stroke="rgba(11,16,32,0.12)" stroke-width="6" opacity="0.85" />
+                  </g>
+
+                  <g transform="translate(96 82)">
+                    <circle cx="88" cy="420" r="34" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <circle cx="460" cy="166" r="34" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M122 420 C208 392 318 300 426 166" fill="none" stroke="url(#dt1)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M424 166 l-10 -22 l-18 14" fill="none" stroke="url(#dt1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>Data Readiness = دقت تحلیل و پیش‌بینی</div>
+              <div class="muted">Data Requirements</div>
+              <div>۱۴ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            برای اینکه AI درست کار کند و داشبوردها واقعی باشند، باید داده‌های پایه اقلام، موجودی، تاریخچه خرید، تامین‌کنندگان، قراردادها و مصرف را داشته باشیم.
+            این‌ها همان خوراکی هستند که پیش‌بینی نیاز و تشخیص ریسک تامین را ممکن می‌کنند.
+          </aside>
+        </section>
+
+        <!-- 15 -->
+        <section class="vpl-slide" data-scheme="int" data-chapter="یکپارچگی" data-timeline="Integration">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M60 70 h44 v44 H60 Z" />
+                <path d="M96 96 h44 v44 H96 Z" />
+                <path d="M104 70 h36" />
+                <path d="M60 114 h36" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">یکپارچگی‌ها</div>
+                  <div class="brand__meta">اتصال تدارکات به مالی، انبار و نگهداری</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Integration</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">یکپارچگی‌ها در نسخه عملیاتی</div>
+                <h2>ارزش واقعی وقتی کامل می‌شود که سیستم‌ها به هم وصل باشند</h2>
+                <ul class="bullets">
+                  <li class="fragment"><span dir="ltr">ERP/مالی</span>: بودجه، پرداخت، اسناد</li>
+                  <li class="fragment">انبار/<span dir="ltr">WMS</span>: رسید، حواله، موجودی</li>
+                  <li class="fragment">مدیریت دارایی/نگهداری (<span dir="ltr">CMMS/EAM</span>): برنامه تعمیرات و قطعات یدکی</li>
+                  <li class="fragment">اتوماسیون اداری: مکاتبات و گردش کار</li>
+                  <li class="fragment">پیامک/ایمیل: اعلان‌ها و <span dir="ltr">SLA</span> (در صورت وجود)</li>
+                  <li class="fragment">سامانه مناقصات/مزایده</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="یکپارچگی سامانه‌ها">
+                  <defs>
+                    <linearGradient id="in1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="280" cy="280" r="84" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                  <circle cx="280" cy="280" r="26" fill="url(#in1)" opacity="0.95" />
+
+                  <g fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3">
+                    <rect x="90" y="156" width="130" height="84" rx="22" />
+                    <rect x="340" y="140" width="130" height="84" rx="22" />
+                    <rect x="90" y="328" width="130" height="84" rx="22" />
+                    <rect x="340" y="344" width="130" height="84" rx="22" />
+                  </g>
+                  <g stroke="url(#in1)" stroke-width="8" stroke-linecap="round" fill="none">
+                    <path d="M220 200 C252 214 260 230 280 246" />
+                    <path d="M340 182 C316 198 304 214 280 246" />
+                    <path d="M220 370 C252 356 260 340 280 316" />
+                    <path d="M340 392 C316 378 304 352 280 316" />
+                  </g>
+                  <g stroke="rgba(11,16,32,0.16)" stroke-width="6" stroke-linecap="round">
+                    <path d="M116 196 h78" />
+                    <path d="M366 180 h78" />
+                    <path d="M116 370 h78" />
+                    <path d="M366 394 h78" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>Integration = جریان داده بدون دوباره‌کاری</div>
+              <div class="muted">Connected Systems</div>
+              <div>۱۵ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            برای برق منطقه‌ای، ارزش واقعی وقتی کامل می‌شود که سامانه با مالی، انبار و نگهداری دارایی‌ها یکپارچه شود.
+            آن وقت نیازها از تعمیرات و بهره‌برداری به تدارکات وصل می‌شود و تصمیمات خرید به ریسک بهره‌برداری لینک می‌خورند.
+          </aside>
+        </section>
+
+        <!-- 16 -->
+        <section class="vpl-slide" data-scheme="sec" data-chapter="امنیت" data-timeline="امنیت">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M100 34 L156 60 V102 C156 134 132 160 100 170 C68 160 44 134 44 102 V60 Z" />
+                <path d="M74 104 l18 18 l40 -48" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">امنیت و کنترل دسترسی</div>
+                  <div class="brand__meta">RBAC + Audit + تفکیک داده تامین‌کنندگان</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Security</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">امنیت و کنترل دسترسی</div>
+                <h2>قابل اطمینان برای محیط سازمانی</h2>
+                <ul class="bullets">
+                  <li class="fragment">نقش‌محور: مدیران / کارشناسان / تامین‌کنندگان</li>
+                  <li class="fragment">سطح دسترسی مشخص برای هر داشبورد</li>
+                  <li class="fragment">ثبت رویدادها و تغییرات (<span dir="ltr">Audit Trail</span>)</li>
+                  <li class="fragment"><span dir="ltr">TLS</span> + سیاست نگهداری اسناد و فایل‌ها</li>
+                  <li class="fragment">تفکیک داده تامین‌کنندگان (عدم مشاهده اطلاعات رقبا)</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="امنیت">
+                  <defs>
+                    <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M280 110 L410 160 V266 C410 354 350 430 280 454 C210 430 150 354 150 266 V160 Z" fill="rgba(255,255,255,0.78)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <path d="M214 286 l40 40 l92 -110" fill="none" stroke="url(#s1)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="168" y="124" width="224" height="64" rx="24" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                  <path d="M206 156 h148" stroke="rgba(11,16,32,0.18)" stroke-width="10" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>RBAC + Audit Trail + TLS</div>
+              <div class="muted">Secure by Design</div>
+              <div>۱۶ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            خود دمو تاکید می‌کند داشبوردها بر اساس نقش طراحی شده و سطح دسترسی مشخص دارند.
+            در اجرا، این را با RBAC دقیق، ثبت لاگ ممیزی، رمزنگاری ارتباط و تفکیک داده تامین‌کنندگان تکمیل می‌کنیم تا هم امنیت باشد هم تعارض منافع پیش نیاید.
+          </aside>
+        </section>
+
+        <!-- 17 -->
+        <section class="vpl-slide" data-scheme="tech" data-chapter="فناوری" data-timeline="فناوری‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M54 74 H146 V126 H54 Z" />
+                <path d="M74 54 V74" />
+                <path d="M126 54 V74" />
+                <path d="M74 126 V146" />
+                <path d="M126 126 V146" />
+                <path d="M82 100 h36" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">فناوری‌ها و ابزارهای کلیدی</div>
+                  <div class="brand__meta">طبق سایت دمو</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Tech Stack</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">فناوری‌ها (طبق دمو)</div>
+                <h2>پشته مدرن برای توسعه، تحلیل و مقیاس‌پذیری</h2>
+                <div class="chips">
+                  <span class="chip chip--accent"><span dir="ltr">Next.js 16</span> + <span dir="ltr">React 19</span></span>
+                  <span class="chip"><span dir="ltr">Tailwind CSS v4</span></span>
+                  <span class="chip"><span dir="ltr">Node.js</span> / <span dir="ltr">Express</span></span>
+                  <span class="chip"><span dir="ltr">GraphQL</span> + <span dir="ltr">REST</span></span>
+                  <span class="chip"><span dir="ltr">PostgreSQL</span> + <span dir="ltr">MongoDB</span></span>
+                  <span class="chip"><span dir="ltr">TensorFlow</span> + <span dir="ltr">Scikit-learn</span></span>
+                  <span class="chip"><span dir="ltr">Docker</span> + <span dir="ltr">Kubernetes</span></span>
+                  <span class="chip"><span dir="ltr">D3.js</span> / <span dir="ltr">Chart.js</span></span>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="پشته فناوری">
+                  <defs>
+                    <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(132 134)">
+                    <rect x="0" y="244" width="296" height="86" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="18" y="262" width="120" height="14" rx="7" fill="rgba(11,16,32,0.14)" />
+                    <rect x="18" y="286" width="170" height="14" rx="7" fill="url(#t1)" opacity="0.9" />
+
+                    <rect x="24" y="154" width="248" height="86" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="44" y="176" width="120" height="14" rx="7" fill="url(#t1)" opacity="0.9" />
+                    <rect x="44" y="200" width="150" height="14" rx="7" fill="rgba(11,16,32,0.14)" />
+
+                    <rect x="48" y="64" width="200" height="86" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="66" y="86" width="128" height="14" rx="7" fill="rgba(11,16,32,0.14)" />
+                    <rect x="66" y="110" width="92" height="14" rx="7" fill="url(#t1)" opacity="0.9" />
+
+                    <rect x="72" y="-16" width="152" height="76" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="90" y="10" width="92" height="14" rx="7" fill="url(#t1)" opacity="0.9" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>مقیاس‌پذیر، قابل توسعه، آماده Production</div>
+              <div class="muted">Modern Stack</div>
+              <div>۱۷ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            این فناوری‌ها از بخش فناوری‌های سایت دمو برداشته شده: Next و React، استایل Tailwind، بک‌اند Node/Express،
+            APIهای GraphQL و REST، دیتابیس Postgres و Mongo، لایه ML با TensorFlow و scikit-learn، و استقرار Docker/Kubernetes.
+          </aside>
+        </section>
+
+        <!-- 18 -->
+        <section class="vpl-slide" data-scheme="arch" data-chapter="فناوری" data-timeline="معماری استقرار">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M52 66 H148 V96 H52 Z" />
+                <path d="M62 104 H138 V134 H62 Z" />
+                <path d="M72 142 H128 V172 H72 Z" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">معماری استقرار پیشنهادی</div>
+                  <div class="brand__meta">برای Production و پایداری</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Production</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">معماری استقرار (پیشنهادی)</div>
+                <h2>تفکیک سرویس‌ها برای پایداری و مقیاس</h2>
+                <ul class="bullets">
+                  <li class="fragment"><span dir="ltr">App/Web</span>: سرویس وب و <span dir="ltr">API</span></li>
+                  <li class="fragment"><span dir="ltr">Data</span>: <span dir="ltr">PostgreSQL</span> (هسته) + <span dir="ltr">MongoDB</span> (اسناد/لاگ‌های خاص)</li>
+                  <li class="fragment"><span dir="ltr">Cache/Queue</span> (پیشنهادی): <span dir="ltr">Redis</span> + <span dir="ltr">Message Queue</span></li>
+                  <li class="fragment"><span dir="ltr">Analytics/AI</span>: سرویس جدا + زمان‌بندی محاسبات</li>
+                  <li class="fragment"><span dir="ltr">Observability</span>: مانیتورینگ، لاگینگ، بکاپ</li>
+                  <li class="fragment"><span dir="ltr">HA/DR</span>: افزونگی + پشتیبان‌گیری + بازیابی</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="معماری لایه‌ای">
+                  <defs>
+                    <linearGradient id="ar1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(128 116)">
+                    <rect x="0" y="0" width="304" height="92" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="22" y="24" width="140" height="16" rx="8" fill="url(#ar1)" opacity="0.9" />
+                    <rect x="22" y="52" width="190" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+
+                    <rect x="22" y="112" width="260" height="96" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="44" y="140" width="160" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+                    <rect x="44" y="168" width="120" height="16" rx="8" fill="url(#ar1)" opacity="0.9" />
+
+                    <rect x="44" y="226" width="216" height="106" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="66" y="254" width="140" height="16" rx="8" fill="url(#ar1)" opacity="0.9" />
+                    <rect x="66" y="282" width="160" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+
+                    <rect x="66" y="352" width="172" height="92" rx="26" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="88" y="380" width="118" height="16" rx="8" fill="rgba(11,16,32,0.14)" />
+                    <rect x="88" y="408" width="92" height="16" rx="8" fill="url(#ar1)" opacity="0.9" />
+
+                    <path d="M152 92 v20" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M152 208 v18" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M152 332 v20" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تفکیک لایه‌ها = پایداری و مقیاس</div>
+              <div class="muted">Deployment Architecture</div>
+              <div>۱۸ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            برای اینکه سامانه در عمل پایدار بماند، بهتر است سرویس تحلیل/AI از وب جدا باشد و پایگاه داده هم جدا.
+            برای نسخه تولیدی، افزونگی و بکاپ و مانیتورینگ باید از ابتدا طراحی شود.
+          </aside>
+        </section>
+
+        <!-- 19 -->
+        <section class="vpl-slide" data-scheme="infra" data-chapter="فناوری" data-timeline="زیرساخت">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M56 52 H144 V86 H56 Z" />
+                <path d="M56 92 H144 V126 H56 Z" />
+                <path d="M56 132 H144 V166 H56 Z" />
+                <path d="M76 70 h48" />
+                <path d="M76 110 h48" />
+                <path d="M76 150 h48" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">سخت‌افزار و زیرساخت</div>
+                  <div class="brand__meta">روش درست سایزینگ</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Sizing</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">زیرساخت موردنیاز</div>
+                <h2>عددسازی بی‌پایه نکنیم؛ سایزینگ تابع داده است</h2>
+                <ul class="bullets">
+                  <li class="fragment">متغیرهای سایزینگ: تعداد کاربر، سفارش/روز، اقلام، حجم اسناد</li>
+                  <li class="fragment"><span dir="ltr">Pilot</span>: حداقل ۲ نود منطقی (App/AI + DB)</li>
+                  <li class="fragment"><span dir="ltr">Production</span>: ۳ لایه (App, AI, DB) + <span dir="ltr">HA</span></li>
+                  <li class="fragment">Storage: اسناد، پیوست‌ها، گزارش‌ها</li>
+                  <li class="fragment">شبکه: <span dir="ltr">TLS</span>، محدودیت دسترسی، تفکیک نقش تامین‌کننده</li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="زیرساخت و مقیاس">
+                  <defs>
+                    <linearGradient id="h1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(138 122)">
+                    <rect x="0" y="0" width="284" height="110" rx="28" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="0" y="128" width="284" height="110" rx="28" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <rect x="0" y="256" width="284" height="110" rx="28" fill="rgba(255,255,255,0.86)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+
+                    <circle cx="44" cy="56" r="12" fill="url(#h1)" opacity="0.9" />
+                    <circle cx="44" cy="184" r="12" fill="url(#h1)" opacity="0.9" />
+                    <circle cx="44" cy="312" r="12" fill="url(#h1)" opacity="0.9" />
+
+                    <path d="M76 56 h164" stroke="rgba(11,16,32,0.16)" stroke-width="10" stroke-linecap="round" />
+                    <path d="M76 184 h132" stroke="rgba(11,16,32,0.16)" stroke-width="10" stroke-linecap="round" />
+                    <path d="M76 312 h148" stroke="rgba(11,16,32,0.16)" stroke-width="10" stroke-linecap="round" />
+
+                    <path d="M252 46 v20" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M252 174 v20" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                    <path d="M252 302 v20" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <path d="M450 160 C500 220 500 340 450 400" fill="none" stroke="url(#h1)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M450 400 l-18 -18 l26 -6" fill="none" stroke="url(#h1)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>سایزینگ: بر اساس حجم تراکنش و اسناد</div>
+              <div class="muted">Infrastructure</div>
+              <div>۱۹ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            عددسازی بی‌پایه نکنیم. سایزینگ باید بر اساس حجم تراکنش و اسناد سازمان انجام شود.
+            برای پایلوت، جداسازی اپ و دیتابیس کافی است. برای تولید، تفکیک لایه‌ها و افزونگی و سیاست نگهداری فایل‌ها ضروری است.
+          </aside>
+        </section>
+
+        <!-- 20 -->
+        <section class="vpl-slide" data-scheme="gov" data-chapter="حکمرانی" data-timeline="حکمرانی خرید">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M70 58 H130" />
+                <path d="M82 58 V44 H118 V58" />
+                <path d="M86 58 v54" />
+                <path d="M114 58 v54" />
+                <path d="M64 112 H136" />
+                <path d="M56 112 v20 c0 14 18 26 44 26 s44-12 44-26 v-20" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">حکمرانی خرید</div>
+                  <div class="brand__meta">قابل دفاع، مستند، شفاف</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">Governance</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">استانداردسازی و حکمرانی خرید</div>
+                <h2>وقتی معیار شفاف باشد، تصمیم قابل دفاع می‌شود</h2>
+                <ul class="bullets">
+                  <li class="fragment">مدل ارزیابی تامین‌کننده: کیفیت/زمان/قیمت/<span dir="ltr">SLA</span></li>
+                  <li class="fragment">سیاست سقف خرید و مدیریت قرارداد</li>
+                  <li class="fragment">شفافیت و مستندسازی تصمیم‌ها</li>
+                  <li class="fragment">هم‌راستایی با اصول <span dir="ltr">Procurement Governance</span></li>
+                </ul>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="حکمرانی و مستندسازی">
+                  <defs>
+                    <linearGradient id="gv1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="118" y="144" width="324" height="272" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="146" y="172" width="268" height="56" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="168" y="194" width="118" height="16" rx="8" fill="url(#gv1)" opacity="0.9" />
+                  <path d="M168 264 h224" stroke="rgba(11,16,32,0.16)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M168 304 h186" stroke="rgba(11,16,32,0.16)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M168 344 h148" stroke="url(#gv1)" stroke-width="10" stroke-linecap="round" />
+                  <circle cx="392" cy="346" r="14" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.14)" stroke-width="4" />
+                  <path d="M386 346 l6 6 l14 -18" fill="none" stroke="url(#gv1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>شفافیت = کاهش ریسک تصمیم</div>
+              <div class="muted">Procurement Governance</div>
+              <div>۲۰ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            دمو روی مدیریت قرارداد و سقف خرید تاکید دارد. این دقیقاً همان چیزی است که خرید را قابل دفاع می‌کند:
+            معیار روشن، مستندات روشن و تصمیم قابل پیگیری. وقتی مدل ارزیابی تامین‌کننده شفاف باشد، انتخاب تامین‌کننده هم قابل دفاع می‌شود.
+          </aside>
+        </section>
+
+        <!-- 21 -->
+        <section class="vpl-slide" data-scheme="std" data-chapter="حکمرانی" data-timeline="استانداردها">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="100" cy="88" r="44" />
+                <path d="M76 126 v40 l24 -14 l24 14 v-40" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">استانداردهای مرتبط</div>
+                  <div class="brand__meta">برای اعتبار مدیریتی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">ISO</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">استانداردهای مرتبط</div>
+                <h2>چارچوب استاندارد برای خرید و دارایی‌ها</h2>
+                <ul class="bullets">
+                  <li class="fragment"><span dir="ltr">ISO 20400</span>: راهنمای خرید/تدارکات پایدار (<span dir="ltr">Guidance</span>)</li>
+                  <li class="fragment"><span dir="ltr">ISO 55000</span>: اصول مدیریت دارایی‌ها (ارتباط با قطعات یدکی بحرانی و چرخه عمر)</li>
+                </ul>
+                <p class="note">
+                  هدف از اشاره به استانداردها، ایجاد زبان مشترک مدیریتی و کمک به حکمرانی خرید در نسخه عملیاتی است.
+                </p>
+              </div>
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="استانداردها">
+                  <defs>
+                    <linearGradient id="is1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(150 136)">
+                    <rect x="0" y="0" width="260" height="288" rx="34" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <circle cx="130" cy="92" r="62" fill="rgba(11,16,32,0.06)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M98 92 l20 20 l44 -54" fill="none" stroke="url(#is1)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="56" y="184" width="148" height="18" rx="9" fill="rgba(11,16,32,0.14)" />
+                    <rect x="56" y="218" width="114" height="18" rx="9" fill="url(#is1)" opacity="0.9" />
+                    <rect x="56" y="252" width="172" height="18" rx="9" fill="rgba(11,16,32,0.14)" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div><span dir="ltr">ISO 20400</span> | <span dir="ltr">ISO 55000</span></div>
+              <div class="muted">Standards Reference</div>
+              <div>۲۱ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            اگر بخواهیم نگاه استاندارد داشته باشیم: ISO 20400 برای «راهنمای تدارکات» ارائه شده و می‌تواند به حکمرانی خرید کمک کند.
+            در صنعت برق هم ISO 55000 برای مدیریت دارایی‌ها مهم است چون قطعات یدکی و چرخه عمر تجهیزات با تدارکات گره خورده است.
+          </aside>
+        </section>
+
+        <!-- 22 -->
+        <section class="vpl-slide" data-scheme="demo" data-chapter="جمع‌بندی" data-timeline="سناریوی دمو">
+          <div class="slide-surface">
+            <svg class="watermark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M44 56 H156 V144 H44 Z" />
+                <path d="M44 90 H156" />
+                <path d="M76 90 V144" />
+                <path d="M56 162 H144" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista Power" />
+                <div class="brand__text">
+                  <div class="brand__name">سناریوی دمو در جلسه</div>
+                  <div class="brand__meta">مسیر پیشنهادی نمایش سامانه</div>
+                </div>
+              </div>
+              <div class="client">
+                <span class="tag">جلسه ارائه</span>
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <div class="kicker">سناریوی دمو</div>
+                <h2>نمایش مرحله‌ای برای مخاطب مدیریتی</h2>
+
+                <ul class="bullets">
+                  <li class="fragment">۱) داشبورد مدیریتی: سفارشات باز، تامین به‌موقع، اقلام بحرانی، پیشرفت ماهانه</li>
+                  <li class="fragment">۲) داشبورد کارشناسان: ثبت/تایید درخواست تامین + پیگیری وضعیت تامین</li>
+                  <li class="fragment">۳) داشبورد تامین‌کننده: <span dir="ltr">SLA</span> + تاخیرها + فاکتور/پرداخت</li>
+                  <li class="fragment">۴) تحلیل <span dir="ltr">AI</span>: ریسک تامین + زمان‌بندی سفارش + تحلیل هزینه-کیفیت</li>
+                  <li class="fragment">۵) جمع‌بندی <span dir="ltr">KPI</span>: کارایی تامین، موجودی، ارزیابی تامین‌کننده، تجربه کاربری</li>
+                </ul>
+
+                <div class="btnrow">
+                  <a class="btn btn--primary" href="#" data-embed-url="https://logestics.vistapower.ir/">باز کردن دمو داخل ارائه</a>
+                  <a class="btn" href="#" data-embed-url="https://logestics.vistapower.ir/login">ورود به پنل دمو</a>
+                </div>
+              </div>
+
+              <div class="slide-visual">
+                <svg class="ill" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مراحل دمو">
+                  <defs>
+                    <linearGradient id="dm1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" />
+                      <stop offset="1" stop-color="var(--accent-2)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="96" y="140" width="368" height="252" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                  <rect x="120" y="170" width="320" height="52" rx="18" fill="rgba(11,16,32,0.06)" />
+                  <rect x="140" y="190" width="132" height="14" rx="7" fill="url(#dm1)" opacity="0.9" />
+
+                  <g transform="translate(128 246)">
+                    <rect x="0" y="0" width="304" height="52" rx="18" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="28" cy="26" r="12" fill="url(#dm1)" opacity="0.95" />
+                    <path d="M56 26 h220" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+                  <g transform="translate(128 310)">
+                    <rect x="0" y="0" width="304" height="52" rx="18" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.10)" stroke-width="3" />
+                    <circle cx="28" cy="26" r="12" fill="url(#dm1)" opacity="0.7" />
+                    <path d="M56 26 h194" stroke="rgba(11,16,32,0.16)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(112 410)">
+                    <circle cx="48" cy="48" r="38" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <circle cx="168" cy="48" r="38" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <circle cx="288" cy="48" r="38" fill="rgba(255,255,255,0.92)" stroke="rgba(11,16,32,0.12)" stroke-width="3" />
+                    <path d="M86 48 h44" stroke="url(#dm1)" stroke-width="10" stroke-linecap="round" />
+                    <path d="M206 48 h44" stroke="url(#dm1)" stroke-width="10" stroke-linecap="round" />
+                    <circle cx="48" cy="48" r="14" fill="url(#dm1)" opacity="0.92" />
+                    <circle cx="168" cy="48" r="14" fill="url(#dm1)" opacity="0.82" />
+                    <circle cx="288" cy="48" r="14" fill="url(#dm1)" opacity="0.72" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>پایان: جمع‌بندی KPI و مسیر استقرار</div>
+              <div class="muted">Demo Walkthrough</div>
+              <div>۲۲ / ۲۲</div>
+            </div>
+          </div>
+
+          <aside class="notes">
+            اول داشبورد مدیریتی را نشان می‌دهم تا وضعیت کلان روشن شود: سفارشات باز، تامین به‌موقع و اقلام بحرانی.
+            بعد وارد داشبورد کارشناسان می‌شوم تا جریان واقعی کار را نشان بدهم: ثبت و تایید درخواست و پیگیری تامین.
+            سپس داشبورد تامین‌کننده را می‌آورم تا SLA و تاخیرها و وضعیت مالی شفاف شود.
+            بعد سراغ تحلیل‌های هوش مصنوعی می‌روم: ریسک تامین، زمان‌بندی سفارش بر اساس ظرفیت تامین‌کننده و تحلیل هزینه-کیفیت.
+            در پایان، KPIها را جمع‌بندی می‌کنم.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="vendor/reveal/dist/reveal.js"></script>
+    <script src="vendor/reveal/plugin/notes/notes.js"></script>
+    <script src="js/deck.js"></script>
+  </body>
+</html>
+

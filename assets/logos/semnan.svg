@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="برق منطقه‌ای استان سمنان">
+  <defs>
+    <linearGradient id="smng" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b5fa8" />
+      <stop offset="1" stop-color="#0f8fa2" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#smng)" />
+  <path d="M68 20 L38 70 H58 L50 108 L90 54 H70 Z" fill="#ffffff" />
+  <path d="M24 96 C34 88 46 86 58 92 C72 99 84 98 100 88" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+</svg>
+
